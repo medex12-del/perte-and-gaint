@@ -1,0 +1,67 @@
+.connection {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.connection-line {
+  stroke: #666;
+  fill: none;
+}
+
+.connection-arrow {
+  fill: #666;
+  stroke: #666;
+}
+
+.connection-selected .connection-line {
+  stroke: #2196F3;
+  stroke-width: 3;
+}
+
+.connection-selected .connection-arrow {
+  fill: #2196F3;
+  stroke: #2196F3;
+}
+
+.connection-critical .connection-line {
+  stroke: #F44336;
+  stroke-width: 2.5;
+}
+
+.connection-critical .connection-arrow {
+  fill: #F44336;
+  stroke: #F44336;
+}
+
+.connection-label-bg {
+  fill: white;
+  stroke: #999;
+  stroke-width: 1;
+}
+
+.connection-selected .connection-label-bg {
+  fill: #E3F2FD;
+  stroke: #2196F3;
+}
+
+.connection-critical .connection-label-bg {
+  fill: #FFEBEE;
+  stroke: #F44336;
+}
+
+.connection-text {
+  fill: #333;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  user-select: none;
+  pointer-events: none;
+}
+
+.connection:hover .connection-line {
+  stroke-width: 3;
+}
+
+.connection:hover .connection-label-bg {
+  stroke-width: 2;
+}

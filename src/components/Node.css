@@ -1,0 +1,108 @@
+.node {
+  transition: all 0.2s ease;
+}
+
+.node-body {
+  fill: white;
+  stroke: #333;
+}
+
+.node-selected .node-body {
+  stroke: #2196F3;
+  fill: #E3F2FD;
+}
+
+.node-critical .node-body {
+  stroke: #F44336;
+  stroke-width: 2.5;
+}
+
+.node-end .node-body {
+  fill: #FFF9C4;
+}
+
+.node-connection-source .node-body {
+  stroke: #4CAF50;
+  stroke-width: 3;
+  fill: #E8F5E9;
+}
+
+.node-connection-mode:hover .node-body {
+  stroke: #2196F3;
+  stroke-width: 3;
+}
+
+.node-divider {
+  stroke: #666;
+}
+
+.node-port {
+  fill: white;
+  stroke: #333;
+  transition: all 0.2s ease;
+}
+
+.node-port-left {
+  fill: #E8F5E9;
+}
+
+.node-port-right {
+  fill: #FFEBEE;
+}
+
+.node-connection-mode .node-port {
+  stroke-width: 3;
+}
+
+.node-connection-mode:hover .node-port {
+  fill: #2196F3;
+  stroke: #2196F3;
+  stroke-width: 4;
+}
+
+.node-connection-source .node-port-right {
+  fill: #4CAF50;
+  stroke: #4CAF50;
+  stroke-width: 4;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.node-selected .node-port {
+  stroke: #2196F3;
+  stroke-width: 3;
+}
+
+.node-critical .node-port {
+  stroke: #F44336;
+}
+
+.node-text {
+  fill: #333;
+  font-family: Arial, sans-serif;
+  user-select: none;
+  pointer-events: none;
+}
+
+.node-label-main {
+  font-size: 18px;
+  font-weight: bold;
+  fill: #333;
+}
+
+.node-value {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.node:hover .node-body {
+  stroke-width: 3;
+}
